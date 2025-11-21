@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peradeniya Blood Bank.com</title>
+    <link rel="stylesheet" href="sty.css">
+    <body background="qq.png">
+            <div class="container">
+                <img src="download.jpg">
+                <h2>Blood Giving Interface</h2><br>
+                <br>
+                <form action="given.php" method="post">
+                
+            <input type="text" name="uid"  placeholder="Email ID or UserName"required>
+            <label for="r3" id="u_i">User ID</label><br><hr><br>
+
+            <div class="box">
+                <select name="type">
+                    <option value="A">A-</option>
+                    <option value="A+">A+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="B-">B-</option>
+                    <option value="B+">B+</option>
+                    <option value="O">O-</option>
+                    <option value="O+">O+</option>
+                    
+                    
+                 </select>
+                <center><label for=""><h3>Select your Blood Group</h3></label></center> <hr><br>
+                <label for="">Details of available dates and times</label><br><br>
+            <textarea name="det" cols="30" rows="3" placeholder="date and time" required></textarea><br><hr><br>
+            
+
+            <label for="">Address</label><br><br>
+            <textarea name="add" cols="30" rows="3" placeholder="Address" required></textarea><br><br>
+
+            <input type="submit" value="Given">
+
+            </div>
+        </form>
+
+    
+</body>
+</html>

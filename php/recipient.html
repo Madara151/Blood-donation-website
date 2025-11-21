@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="sty.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peradeniya Blood Bank.com</title>
+</head>
+<body background="qq.png">
+    <div class="container"><br>
+        <img src="download.jpg">
+        <h2>Blood Recipient Interface</h2>
+        <form action="view.php" method="post">
+            <div class="box">
+                <select name="type">
+                    <option value="blood_donorreg">Blood Donor</option>
+                    <option value="blood_recipient">Blood Recipient</option>
+                    
+                 </select>
+                <center><label for=""><h3>Blood donor or Recipient</h3></label></center>
+            </div>
+            <input type="text" name="uid" placeholder="User name"><label for="">User Name</label>
+            <input type="password" name="pw" placeholder="Password"><label for="">Password</label><br><br>
+            <input type="submit" value="View details">
+        </form><br><hr><br>
+
+        <form action="searchblood.php" method="post">
+        <div class="box">
+            <select name="type">
+                <option value="A-">A-</option>
+                <option value="A+">A+</option>
+                <option value="AB-">AB-</option>
+                <option value="AB+">AB+</option>
+                <option value="B-">B-</option>
+                <option value="B+">B+</option>
+                <option value="O">O-</option>
+                <option value="O+">O+</option>
+                
+                
+             </select>
+            <center><label for=""><h3>Search Blood Group</h3></label></center> <k> <input type="submit" value="Search"></k>
+        </div>
+        </form>
+        
+    </div>
+
+</body>
+</html>

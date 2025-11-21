@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+    <head>
+        <title>Register</title>
+        <link rel="stylesheet" href="style/register.css">
+    </head>
+    <body background="images/qq.png"><br><br>
+        <div class="container">
+        <a href="index.html"><br><br>
+            <img src="logo/download.jpg">
+        </a>
+        <form action="php/register.php" method="post">
+            <font size="6" face="calibri">Registration</font><br><br>
+            <font size="5"><label for="r1" id="f_n">Blood Donor <font color="red">OR </font>Blood Recipient</label></font><br><br>
+            <div class="box">
+                <select name="donor" required>
+                    <option value="blood_donorreg">Blood Donor</option>
+                    <option value="blood_recipient">Blood Recipient</option>
+    
+                </select><br>
+            </div>
+            <font size="3" color="red">please select Donor or recipient</font><br><br>
+          
+          
+
+            <label for="" id="f_n">First Name</label>
+            <input type="text" name="name" placeholder="FirstName" required><br><br>
+
+            <label for="r2" id="l_n">Last Name</label>
+            <input type="text" name="lname"  placeholder="LastName" required><br><br>
+
+            <label for="r4" id="p_n">Phone No </label>
+            <input type="tel" name="pno" placeholder="10 characters" required><br><br>
+
+            <label for="r3" id="u_i">User ID</label>
+            <input type="text" name="uid"  placeholder="Email ID or UserName"required><br><br>
+
+            <label for="r5" id="pass">Password</label>
+            <input type="password" name="pw"  placeholder="8 characters"required><br><br>
+
+            <label for="r6" id="blood_type">Blood type</label>
+            <input type="text" name="bt"  placeholder="Bloodtype" required><br><br>
+
+            <label for="r6" id="age">Age</label>
+            <input type="number" name="age" placeholder="Age" required><br><br>
+            
+            <label for="r6" id="medi_history">Medical History </label>
+            <input type="text" name="mh"  placeholder="medi_history" required><br><br>
+
+            <input type="submit" value="Register" onclick="alert(' Thank for your Registration . please save your details')"><br><br>
+            <input type="reset" value="refresh" onclick="alert('Refresh form ')"><br><br>
+
+            
+        </form>
+
+            <a href="login.html">
+                <input type="button" value="Login" onclick="alert('are you sure Register to Peradeniya Blood Bank ')"> </input>
+            </a>
+           
+        </div>
+    </body>
+</html>

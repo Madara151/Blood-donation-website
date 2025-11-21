@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+    <head>
+        <title>Login</title>
+        <link rel="stylesheet" href="style/login.css">
+    </head>
+    <body background="images/qq.png">
+        <center>
+        <div id="container"><br><br><br>
+            <form action="php/login.php" method="post" >
+                <a href="index.html">
+                    <img src="logo/download.jpg">
+                </a>
+                <div class="border-box">
+                    <h2>Blood Donor Login</h2>
+                    <form action="php/login.php" method="post">
+                        <label for="r1" id="f_n">Blood Donor <font color="red">OR </font>Blood Recipient</label><br><br>
+                        <div class="box">
+                            <select name="donor" >
+                                <option value="blood_donorreg">Blood Donor</option>
+                                <option value="blood_recipient">Blood Recipient</option>
+                
+                            </select><br><br>
+                        </div>
+                        <font size="3" color="red">please select Donor or recipient</font><br><br>
+                        
+                    <label for="u_name" id="un">User ID</label>
+                    <input type="text" name="uid" Placeholder="UserName" id="u_name"><br>
+
+                    <label for="passwd" id="ps">Password</label>
+                    <input type="password" name="pw" placeholder="Password" id="passwd"><br><br><br><hr><br><br>
+
+                    <center><input type="submit" value="Login" name="login" onclick="alert('are you sure enter correct details?')"></input><br><br>
+                     <a href="register.html"><input type="button" value="Exit"></a></center>
+                </form>
+                </div>
+            </form>
+        </div>
+    </center>
+    </body>
+</html>

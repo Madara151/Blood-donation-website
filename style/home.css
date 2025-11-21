@@ -1,0 +1,140 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    text-align:center;
+    width: 100%;
+    }
+     
+
+.head{
+    color: rgb(242, 249, 249);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 50PX;
+    top: 20%;
+    
+	display: flex;
+	justify-content:space-evenly;
+}
+
+.head input[type="submit"]:hover{
+	opacity: 0.8;
+}
+
+.head input[type="submit"]{
+	width: 250px;
+	height: 70px;
+
+	top: 30%;
+	right: 20%;
+	display: inline;
+	align-items: end;
+	color: #e9f4fb;
+	background: black;
+	width: 200px;
+	height: 70px;
+}
+
+
+VV{
+    COLOR:rgb(255, 255, 255);
+    
+}
+
+.marquee{
+    color: rgb(208, 156, 156);
+    font-size: 20px;
+}
+
+
+
+
+/**************************************IMAGE SLIDER**********************************************/
+
+
+#slider{
+	overflow: hidden;
+	
+}
+
+#slider figure{
+	position: relative;
+	width: 500%;
+	margin: 0;
+	animation: 25s slider infinite;
+}
+
+#slider figure img{
+	width: 20%;
+	float: left;
+}
+.slide{
+	width: 1000px;
+	margin-left:0px;
+	border-radius: 20px;
+}
+
+@keyframes slider{
+
+	0%{
+		left:0;
+	}
+	15%{
+		left: 0;
+	}
+	30%{
+		left: -100%;
+	}
+	35%{
+		left:-100;
+	}
+	42%{
+		left: -200%;
+	}
+	50%{
+		left: -200%;
+	}
+	70%{
+		left: -300%;
+	}
+	80%{
+		left: -300%;
+	}
+	90%{
+		left: -400%;
+	}
+	95%{
+		left: -400%;
+	}
+	100%{
+		left: -400%;
+	}
+
+
+
+}
+
+
+
+ /*******************  DONOR ***********************/
+ input[type="submit"]{
+	width: 400px;
+	height:50px;
+	border: 1px solid;
+	background:#2691d9;
+	border-radius: 25px;
+	font-size:18px;
+	color:#e9f4fb;
+	font-weight:700;
+	cursor:pointer;
+	border:none;
+	letter-spacing:2px;
+}
+
+kk input[type="submit"]:hover{
+	color:white;
+    width: 600px;
+	background:rgb(114, 4, 4);
+	transition:1s;
+	outline:none;
+	transform: scale(1.06);
+}

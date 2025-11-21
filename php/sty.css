@@ -1,0 +1,226 @@
+img{
+    height: 80px;
+    width: 80px;
+    border-radius: 100px;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    text-align:center;
+    width: 100%;
+    }
+
+
+.container{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    width:500px;
+    height: 700px;
+    background: rgb(166,180,209);
+    background: silver;
+    border-radius:10px;
+    box-shadow: none;
+    box-shadow:0 0 8px rgb(44, 97, 9),
+                0 0 17px rgb(64, 106, 178),
+                0 0 10px rgb(0, 0, 0),
+                0 0 30px rgb(35, 118, 118);
+                
+                
+                opacity:0.9;
+    
+}
+input[type=text], input[type=password]{
+    width:20%;
+    padding:7px 10px;
+    margin: 10px 0;
+    display:inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    }
+
+
+    input[type=submit]{
+        width: 40%;
+        height:40px;
+        border: 1px solid;
+        background:#1d5a6c;
+        border-radius: 25px;
+        font-size:18px;
+        color:#661414;
+        font-weight:700;
+        cursor:pointer;
+        border:none;
+        letter-spacing:2px;
+    }
+
+    input[type=submit]:hover{
+        opacity: 0.9;
+    }
+
+    label{
+        font-size: 20px;
+        color: rgb(0, 0, 0);
+        font-family: 'Times New Roman', Times, serif;
+        font-weight: 400;
+    }
+
+    .box{
+        padding:2px;
+        cursor:pointer;
+    }
+    
+    
+    
+    .box select{
+        background: rgb(85, 103, 103);
+        color:rgb(0, 0, 0);
+        padding:10px;
+        width:130px;
+        height:30px;
+        border:none;
+        border-radius:8px;
+        font-size:20px;
+        cursor:pointer;
+        box-shadow: 2px 2px 2px 2px rgba(0,0,0,0.5);
+        
+        outline:none;
+        
+    }
+    .box select:hover{
+        opacity:0.8;
+    }
+     
+
+    /*************************Table************************/
+    
+
+table {
+    border-collapse: collapse;
+    text-align: center;
+	vertical-align: middle;
+  }
+  
+  th, td {
+    border: 1px solid black;
+    padding: 8px;
+  }
+  
+ 
+  
+  thead th {
+    width: 25%;
+  }
+  
+  caption {
+    font-weight: bold;
+    font-size: 24px;
+    text-align: left;
+    color: #ffffff;
+    margin-bottom: 16px;
+  }
+
+thead th {
+  width: 25%;
+}
+
+
+
+thead{
+    background-color: #000000;
+    color:white;
+    font-size: 0.875rem;
+	text-transform: uppercase;
+	letter-spacing: 2%;
+}
+
+/***********************************Over Table *****************************************/
+
+
+td input[type=text], input[type=password]{
+    width:20%;
+    padding:7px 10px;
+    margin: 10px 0;
+    display:inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    }
+
+
+        
+   input[type=submit]{
+        width: 40%;
+        height:60px;
+        border: 1px solid;
+        background:#1d5a6c;
+        border-radius: 25px;
+        font-size:18px;
+        color:#661414;
+        font-weight:700;
+        cursor:pointer;
+        border:none;
+        letter-spacing:2px;
+    }
+
+
+    k input[type=submit]{
+        width: 20%;
+        height:30px;
+        border: 1px solid;
+        background:#0b0c0c;
+        border-radius: 25px;
+        font-size:18px;
+        color:#ffffff;
+        font-weight:700;
+        cursor:pointer;
+        border:none;
+        letter-spacing:2px;
+    }
+
+    button{
+        width: 40%;
+        height:60px;
+        border: 1px solid;
+        background:#1d5a6c;
+        border-radius: 25px;
+        font-size:18px;
+        color:#661414;
+        font-weight:700;
+        cursor:pointer;
+        border:none;
+        letter-spacing:2px;
+    }
+    
+ placeholder{
+    color: #000000;
+}
+
+
+textarea{
+	width:320px;
+	height:60px;
+	font-size:20px;
+	font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	letter-spacing:3px;
+	color:black;
+	text-decoration:italic;
+	background-image:linear-gradient(120deg,silver,white,silver);
+	border:0.1px;
+	border-radius:9px;
+	
+}
+
+t{
+        font-size: x-large;
+        color: #030206;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        text-align: center;
+
+}
+
+label{
+    color:#0b0707;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
